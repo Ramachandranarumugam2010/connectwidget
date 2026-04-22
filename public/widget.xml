@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Module>
+  <ModulePrefs title="Connect widget"
+               height="500"
+               width="500"
+               scrolling="true">
+    <Require feature="setprefs" />
+    <Optional feature="com.ibm.rdm.rm.api" />
+    <Require feature="dynamic-height" />
+  </ModulePrefs>
+  <Content type="html" href="index.html" />
+  
+</Module>

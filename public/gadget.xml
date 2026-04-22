@@ -1,0 +1,14 @@
+<!-- <?xml version="1.0" encoding="UTF-8"?>
+<Module>
+  <ModulePrefs title="Login Gadget" height="300">
+    <Require feature="gadgets.io"/>
+    <Require feature="dynamic-height"/>
+  </ModulePrefs>
+
+  <Content type="html">
+    <![CDATA[
+      <div id="root"></div>
+      <script src="app.js"></script>
+    ]]>
+  </Content>
+</Module> -->
